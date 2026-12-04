@@ -1,7 +1,7 @@
 name: vscode-extension-host
 
 on:
-  # pull_request:
+  pull_request:
   push:
     branches:
       - main
